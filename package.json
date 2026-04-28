@@ -1,0 +1,13 @@
+{
+  "name": "pharos-bytecode-verifier",
+  "version": "1.0.0",
+  "description": "Automated pipeline for Pharos Bytecode Verification",
+  "main": "verify.js",
+  "scripts": {
+    "verify": "node verify.js"
+  },
+  "dependencies": {
+    "ethers": "^6.11.1",
+    "solc": "0.8.20"
+  }
+}
